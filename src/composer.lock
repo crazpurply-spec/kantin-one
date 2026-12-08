@@ -8330,7 +8330,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-03-25T07:43:24+00:00"
+            "time": "2026-03-25T07:43:24+00:00",
+            "published-time": "2026-03-25T07:43:59+00:00"
         },
         {
             "name": "yajra/laravel-datatables-buttons",
@@ -11340,9 +11341,5 @@
         "php": "^8.3"
     },
     "platform-dev": {},
-<<<<<<< HEAD
     "plugin-api-version": "2.11.0"
-=======
-    "plugin-api-version": "2.9.0"
->>>>>>> ddc1581d8639381c0e2c5a3358d308d234636974
 }
